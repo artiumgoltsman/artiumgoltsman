@@ -6,12 +6,12 @@
 
 I take broken pipelines and blank architectures from low-level GPU and runtime bottlenecks up to unattended production systems. Most AI work stops at fragile demos or prompt wrappers. My focus is deterministic engineering around neural models where memory ceilings, latency, and blast radius hold under real load.
 
-#### Sanitized Code Specimens (MIT · CI Verified)
+#### Sanitized Code Specimens (MIT · v0.2.0 · CI Verified)
 
 | Repository | Problem Solved | Verified Stack |
 | --- | --- | --- |
-| [cuda-block-rms-router](https://github.com/artiumgoltsman/cuda-block-rms-router) | 64x64 block-RMS disagreement routing and single-stream CUDA memory pool isolation for hybrid GPU frame interpolation | Python, PyTorch/CUDA patterns, 15 unit tests, GitHub Actions CI |
-| [agent-runtime-guard](https://github.com/artiumgoltsman/agent-runtime-guard) | Deterministic multi-agent runtime guardrails covering git worktree isolation, media ingestion ceilings, compaction circuit-breakers, and SHA-256 delta caching | Pure Python stdlib, CLI, 11 unit tests, GitHub Actions CI |
+| [cuda-block-rms-router](https://github.com/artiumgoltsman/cuda-block-rms-router) | 64x64 block-RMS disagreement quality gate and single-stream CUDA allocator pinning for hybrid GPU frame interpolation | Python 3.11-3.15, PyTorch CPU + NumPy CI (17 tests), Ruff + ty |
+| [agent-runtime-guard](https://github.com/artiumgoltsman/agent-runtime-guard) | Deterministic multi-agent runtime guardrails covering git worktree isolation, MPEG-TS vs TypeScript media sniffing, compaction circuit-breakers, and atomic SHA-256 delta caching | Pure Python stdlib, CLI, Linux + Windows CI (17 tests), Ruff + ty |
 
 #### Verified Production Track Record
 

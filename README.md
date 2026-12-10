@@ -1,6 +1,6 @@
 ### Artium Goltsman
 
-**AI Systems Architect & End-to-End Engineering Problem-Solver** · Israel (100% Remote Worldwide)
+**AI Systems Architect & End-to-End Engineering Problem-Solver** · Israel (Remote Worldwide & Hybrid IL)
 
 [Live Portfolio](https://artium-goltsman.pages.dev/) · [48h Bottleneck Diagnostic](https://artium-goltsman.pages.dev/advisory/) · [AI Automation](https://artium-goltsman.pages.dev/automation/) · [Resume PDF](https://artium-goltsman.pages.dev/artium-goltsman-resume.pdf) · [Book 20m Call](https://cal.com/artium-goltsman/diagnostic) · [LinkedIn](https://www.linkedin.com/in/artium-goltsman-b04b33233/)
 
@@ -15,14 +15,14 @@ I take broken pipelines and blank architectures from low-level GPU and runtime b
 
 #### Verified Production Track Record
 
-- **Multimodal ML & CUDA Pipelines.** Hybrid GPU video interpolation, voice-gated automated QA harnesses combining vision, motion, and audio checks, and procedural 3D workflows shipped into unattended batch runs.
+- **Multimodal ML & CUDA Pipelines.** Hybrid GPU video interpolation, fail-closed automated multimodal QA harnesses combining vision, motion, and audio checks, and procedural 3D workflows shipped into unattended batch runs.
 - **Deterministic Multi-Agent Governance.** Code-enforced workspace boundaries, cold read-only review loops, and mechanical execution gates replacing brittle prompt-only instructions.
 - **High-Concurrency Edge Web & 3D.** Built and shipped [youvsuniverse.com](https://youvsuniverse.com/) solo on Cloudflare Pages and Workers, handling nearly 2M requests across 8 days (over 1M in a single day) and 16 global news outlets with zero peak downtime and a $5 monthly Worker ceiling.
-- **Commercial Production Automation.** Automated multi-platform distribution, Google Ads API engineering, and commercial generative media pipelines previously built under NDA for a stealth Israeli AI/AR startup.
+- **Commercial Production Automation.** Automated multi-platform distribution, Google Ads API engineering, voice-gated automation, and commercial generative media pipelines previously built under NDA for a stealth Israeli AI/AR startup.
 
 #### Working Together
 
-Available for 100% remote system builds, fixed-scope 48-hour production diagnostics, fractional architecture, and proof-evaluated senior engineering roles.
+Available for remote system builds, fixed-scope 48-hour production diagnostics, fractional architecture, and selective Remote Worldwide or Hybrid IL proof-evaluated senior engineering roles.
 
 - Direct email `arteom12@gmail.com`
 - Screened 20m diagnostic call [cal.com/artium-goltsman/diagnostic](https://cal.com/artium-goltsman/diagnostic)
